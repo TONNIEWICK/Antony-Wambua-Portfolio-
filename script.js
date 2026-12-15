@@ -78,5 +78,21 @@
     else done();
   });
 
+  // Scroll-in transitions
+  var items = document.querySelectorAll('.slide:not(.hero) h2, .slide:not(.hero) h3, .slide:not(.hero) > p, .slide:not(.hero) .split > *, .slide:not(.hero) .avail, .tile, .cols > div, .years li, .skill-wrap > *, .contacts li, .job, .bul, .onnavy');
+  var seen = new Set();
+  var rio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  items.forEach(function (el) {
+    if (seen.has(el)) return; seen.add(el);
+    var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+    el.style.setProperty('--d', (idx % 6) * 90 + 'ms');
+    el.classList.add('reveal');
+    rio.observe(el);
+  });
+
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
