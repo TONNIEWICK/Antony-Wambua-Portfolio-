@@ -1,152 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antony Wambua | Portfolio</title>
-<meta name="description" content="Antony Wambua, applied communication graduate in Kenya. Social media, content creation, branding, photography and video.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lilita+One&family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Antony Wambua | Design and communication</title>
+<style>
+:root{--cream:#f8f4ea;--navy:#132a57;--blue:#2f62c9;--sky:#a9c8ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--navy);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
+nav{position:fixed;z-index:9;top:14px;left:50%;translate:-50% 0;display:flex;padding:6px;border-radius:99px;background:linear-gradient(135deg,#132a57e6,#2f62c9d9);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid #ffffff55;box-shadow:inset 0 1px 0 #fff6,0 12px 30px #132a5740;white-space:nowrap}
+nav a{position:relative;color:#fff;text-decoration:none;padding:8px 18px;font-size:15px}
+#pill{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:99px;background:#ffffff33;box-shadow:inset 0 1px 1px #fff8;transition:.55s cubic-bezier(.34,1.4,.5,1)}
+section{max-width:1060px;margin:auto;padding:100px 22px 40px}
+#home{min-height:100svh;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:20px}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.025em;margin-bottom:28px}
+#blob{width:100%;aspect-ratio:1;touch-action:pan-y}
+.btn{display:inline-block;margin-top:24px;padding:12px 26px;border-radius:99px;background:var(--navy);color:#fff;text-decoration:none;transition:.4s}
+.btn:hover{background:var(--blue);transform:translateY(-3px)}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.card{background:#fff9;border:1px solid #fff;border-radius:28px;padding:16px;box-shadow:0 20px 40px #132a571a;transition:transform .35s ease-out,opacity .8s,translate .8s cubic-bezier(.2,.8,.2,1)}
+.card img{display:block;width:100%;border-radius:16px}
+.card h3{font-size:1.1rem;margin-top:10px}
+.hide{opacity:0;translate:0 50px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #f2ae3d;outline-offset:2px}
+@media(max-width:700px){
+nav{top:auto;bottom:calc(12px + env(safe-area-inset-bottom))}
+nav a{padding:9px 12px;font-size:14px}
+#home{grid-template-columns:1fr;text-align:center;padding-top:30px;align-content:center}
+#blob{order:-1;max-width:320px;margin:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ring" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs></svg>
-
-<header class="nav">
-  <a class="logo" href="#top">AW</a>
-  <button class="menu-btn" aria-expanded="false" aria-label="Toggle menu">Menu</button>
-  <nav id="nav">
-    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
-    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main id="top">
-  <!-- HERO -->
-  <section class="slide navy hero">
-    <span class="star s1">&#10022;</span><span class="star s2">&#10022;</span><span class="star s3">&#10022;</span>
-    <h1>Portfolio</h1>
-    <div class="hero-stage">
-      <span class="lab l1">social media</span>
-      <span class="lab l2">content creator</span>
-      <span class="lab l3">photographer</span>
-      <span class="lab l4">video &amp; design</span>
-      <img class="cutout" src="antony-cutout.png" alt="Antony Wambua giving a peace sign">
-    </div>
-    <p class="hero-name">Antony Wambua</p>
-    <p class="avail"><span class="dot"></span>Available for jobs</p>
-    <svg class="ring r-br" viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#ring">storytelling is the job &#8226; storytelling is the job &#8226;</textPath></text></svg>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="slide light">
-    <div class="split">
-      <div class="cut-wrap"><div class="pop"><div class="pop-in"><img src="antony-suit.png" alt="Antony Wambua in a suit"></div><img class="pop-head" src="antony-suit.png" alt="" aria-hidden="true"></div></div>
-      <div>
-        <h2>About me</h2>
-        <p>I'm Antony Wambua, a motivated and detail-oriented Applied Communication student at Multimedia University of Kenya, graduating in November 2026. My foundation is in corporate communication, media relations, content creation and computer applications.</p>
-        <p>I gained practical experience at Kenya Meat Commission in professional communication, teamwork and organisational support. I learn fast, solve problems and manage my time well, and I'm eager to contribute to an organisation while I keep growing.</p>
-      </div>
-    </div>
-    <svg class="ring r-tr" viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#ring">clear words &#8226; strong visuals &#8226; clear words &#8226; strong visuals &#8226;</textPath></text></svg>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education" class="slide navy">
-    <div class="split rev">
-      <div>
-        <h2>Education background</h2>
-        <ul class="years">
-          <li><b>2022</b><span>Multimedia University of Kenya<br>Bachelor's in Applied Communication (graduating Nov 2026)</span></li>
-          <li><b>2022</b><span>Certificate in Computer Applications</span></li>
-          <li><b>2018</b><span>Muvuti Secondary School, KCSE (2018 to 2022)</span></li>
-          <li><b>2010</b><span>Athi River Primary School, KCPE (2010 to 2017)</span></li>
-        </ul>
-      </div>
-      <div class="polaroids">
-        <div class="polaroid" style="--r:4deg"><div class="ph" data-img=""><b>Campus</b></div></div>
-        <div class="polaroid" style="--r:-5deg"><div class="ph" data-img=""><b>Graduation</b></div></div>
-      </div>
-    </div>
-    <svg class="ring r-bl" viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#ring">learning by doing &#8226; learning by doing &#8226; learning by doing &#8226;</textPath></text></svg>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="slide light">
-    <h2>Skills &amp; expertise</h2>
-    <div class="skill-wrap">
-      <div class="skill-col">
-        <h3>Content &amp; social media</h3>
-        <p>Social media management, content creation, photography, videography and graphic design (Adobe tools)</p>
-      </div>
-      <div class="tools">
-        <span class="tool ps">Ps</span><span class="tool ai">Ai</span><span class="tool canva">Canva</span><span class="tool ms">Office</span>
-      </div>
-      <div class="skill-col">
-        <h3>Communication &amp; research</h3>
-        <p>Business and professional writing, public relations, event planning and coordination, customer relations, problem solving and time management</p>
-      </div>
-    </div>
-    <p class="langs">Languages: English and Swahili</p>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="slide navy">
-    <div class="split proj">
-      <div>
-        <h3 class="kicker">Social media for Kenya Meat Commission</h3>
-        <ul class="bul">
-          <li>Created social media content aligned with the commission's visual identity.</li>
-          <li>Designed posters and branded graphics for promotion.</li>
-          <li>Produced photo and video content for communication channels.</li>
-        </ul>
-        <h2 class="huge">Previous<br>projects</h2>
-      </div>
-      <!-- Each tile: data-img for an image, data-video for a video (data-img is then its cover). -->
-      <div class="tiles">
-        <button class="tile c1" style="--ar:0.707" data-img="kmc-livestock-flyer.jpg" aria-label="Livestock contract slaughter flyer"></button>
-        <button class="tile c2" style="--ar:0.5625" data-img="kmc-video-1-cover.jpg" data-video="kmc-video-1.mp4" aria-label="Product video: KMC sausages, meatballs and corned beef"></button>
-        <button class="tile c3" style="--ar:1.005" data-img="kmc-beef-on-bone.jpg" aria-label="Premium beef on bone post"></button>
-        <button class="tile c4" style="--ar:1" data-img="kmc-customer-service-week.jpg" aria-label="Customer Service Week post"></button>
-        <button class="tile c5" style="--ar:0.8" data-img="kmc-beef-bones.jpg" aria-label="KMC beef bones poster"></button>
-        <button class="tile c6" style="--ar:0.5625" data-img="kmc-video-2-cover.jpg" data-video="kmc-video-2.mp4" aria-label="Shop and customer service video"></button>
-        <button class="tile c7" style="--ar:1" data-img="kmc-mazingira-day.jpg" aria-label="Mazingira Day post"></button>
-        <button class="tile c8" style="--ar:0.85" data-img="kmc-t-bone.jpg" aria-label="T-bone steak post"></button>
-        <button class="tile c9" style="--ar:0.9" data-img="christmas-greeting.jpg" aria-label="Christmas and New Year greeting"></button>
-        <button class="tile c1" style="--ar:0.5625" data-img="video-3-cover.jpg" data-video="kmc-video-3.mp4" aria-label="Group hike video"></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="slide light">
-    <h2>Working experience</h2>
-    <p class="job"><b>2025</b> Attachment, Corporate Communication Office, Kenya Meat Commission (May to September)</p>
-    <div class="cols">
-      <div><h3>Content &amp; social media</h3><p>Assisted with social media management and content creation for the commission's channels.</p></div>
-      <div><h3>Photo, video &amp; branding</h3><p>Supported branding, photography and videography for corporate content.</p></div>
-      <div><h3>Customer &amp; stakeholder relations</h3><p>Handled customer relations and supported communication with stakeholders.</p></div>
-      <div><h3>Press &amp; events</h3><p>Contributed to press releases and event coverage.</p></div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="slide light contact">
-    <p class="avail"><span class="dot"></span>Available for jobs</p>
-    <h2 class="huge">Let's work together and create something great!</h2>
-    <ul class="contacts">
-      <li><a href="mailto:antonywambua.aw26@gmail.com">antonywambua.aw26@gmail.com</a> <button id="copy" class="copy">Copy</button></li>
-      <li><a href="tel:+254724793046">0724 793 046</a></li>
-      <li><a href="https://github.com/TONNIEWICK" target="_blank" rel="noopener">github.com/TONNIEWICK</a></li>
-      <li>Athi River, Kenya</li>
-    </ul>
-    <p class="toast" id="toast" role="status" aria-live="polite"></p>
-    <svg class="ring r-br" viewBox="0 0 200 200" aria-hidden="true"><text><textPath href="#ring">open to internships &#8226; open to internships &#8226; open to internships &#8226;</textPath></text></svg>
-  </section>
-</main>
-
-<div class="lightbox" id="lightbox" hidden><button aria-label="Close">&times;</button><img alt=""><video controls playsinline></video></div>
-<footer class="navy"><p>&copy; <span id="year"></span> Antony Wambua</p></footer>
-<script src="script.js"></script>
+<nav aria-label="Main"><span id="pill"></span><a href="#home">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<section id="home">
+<div><h1>Antony Wambua</h1><p>Graphic design, videography and social media management. Based in Athi River, Kenya.</p><a class="btn" href="#work">See my work</a></div>
+<canvas id="blob" role="img" aria-label="Animated 3D liquid shape"></canvas>
+</section>
+<section id="work"><h2>Design work</h2><div class="grid" id="gallery"></div></section>
+<section id="about"><h2>About me</h2><div class="grid">
+<div class="card"><h3>Kenya Meat Commission</h3><p>Corporate communication attachment, May to September 2025: social media, content creation, branding, photography, videography, press releases and event coverage.</p></div>
+<div class="card"><h3>Education</h3><p>Bachelor’s in Applied Communication, Multimedia University of Kenya, 2022–2026.</p></div>
+<div class="card"><h3>Skills</h3><p>Graphic design (Adobe tools, Canva), videography, social media, public relations, event planning, research and Microsoft Office.</p></div>
+</div></section>
+<section id="contact" style="padding-bottom:130px"><h2>Let’s work together</h2><p><a href="mailto:antonywambua.aw26@gmail.com">antonywambua.aw26@gmail.com</a><br><a href="tel:+254724793046">0724 793046</a></p></section>
+<script>
+const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+[['church-poster','Praise and worship poster'],['menu-1','Karibu Hotel menu, version 1'],['menu-2','Karibu Hotel menu, version 2'],['roofing','Roofing services flyer']].forEach(([f,t])=>{
+$('#gallery').insertAdjacentHTML('beforeend',`<figure class="card"><a href="images/${f}.jpg"><img src="images/${f}.jpg" alt="${t}"></a><h3>${t}</h3></figure>`)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('hide');io.unobserve(e.target)}}));
+document.querySelectorAll('.card').forEach(c=>{if(!still){c.classList.add('hide');io.observe(c)}
+c.onpointermove=e=>{if(still||e.pointerType=='touch')return;const r=c.getBoundingClientRect();c.style.transform=`perspective(900px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`};
+c.onpointerleave=()=>c.style.transform=''});
+const links=[...document.querySelectorAll('nav a')];
+function mark(){let a=links[0];links.forEach(l=>{if($(l.hash).getBoundingClientRect().top<innerHeight/2)a=l});
+if(innerHeight+scrollY>=document.body.scrollHeight-4)a=links[3];
+$('#pill').style.left=a.offsetLeft+'px';$('#pill').style.width=a.offsetWidth+'px'}
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+// 3D liquid shape, ray-marched in GLSL
+const c=$('#blob'),g=c.getContext('webgl',{premultipliedAlpha:false});
+if(g){const p=g.createProgram();
+[[g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'],
+[g.FRAGMENT_SHADER,`precision mediump float;uniform float t,s;uniform vec2 m;
+float d(vec3 p){return length(p)-1.+.13*sin(3.*p.x+t)*sin(3.*p.y+t*1.3)*sin(3.*p.z+t*.7);}
+void main(){vec2 u=gl_FragCoord.xy/s*2.-1.;vec3 o=vec3(0,0,3),r=normalize(vec3(u+m*.08,-2.4));float l=0.;
+for(int i=0;i<64;i++){float h=d(o+r*l);l+=h*.7;if(h<.002||l>5.)break;}
+if(l>5.){gl_FragColor=vec4(0);return;}
+vec3 q=o+r*l;vec2 e=vec2(.01,0);vec3 n=normalize(vec3(d(q+e.xyy)-d(q-e.xyy),d(q+e.yxy)-d(q-e.yxy),d(q+e.yyx)-d(q-e.yyx)));
+float f=pow(1.-max(dot(n,-r),0.),2.),k=pow(max(dot(n,normalize(vec3(m+vec2(-.5,.8),1))),0.),30.);
+vec3 col=mix(vec3(.08,.18,.4),vec3(.3,.55,.95),n.y*.5+.5);col=mix(col,vec3(1,.93,.8),f)+k;gl_FragColor=vec4(col,1);}`]]
+.forEach(([type,src])=>{const h=g.createShader(type);g.shaderSource(h,src);g.compileShader(h);g.attachShader(p,h)});
+g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());
+g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+const U=n=>g.getUniformLocation(p,n);let m=[0,0];
+addEventListener('pointermove',e=>m=[e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2]);
+const draw=ms=>{const w=Math.min(c.clientWidth*devicePixelRatio,700)|0;if(c.width!=w)c.width=c.height=w;
+g.viewport(0,0,w,w);g.uniform1f(U('t'),ms/900);g.uniform1f(U('s'),w);g.uniform2f(U('m'),...m);g.drawArrays(g.TRIANGLES,0,3);
+if(!still)requestAnimationFrame(draw)};requestAnimationFrame(draw)}
+</script>
 </body>
 </html>
